@@ -1,6 +1,6 @@
 # Local AI Agent — FastAPI × React × MySQL × RAG
 
-> A polished, ready project that demonstrates a production‑grade chat experience with authentication, per‑chat modes (offline / web / auto), document ingestion + retrieval, streaming tokens via SSE, source citations, evaluation hooks, and optional tracing.
+> A full‑stack chat application with authentication, per‑chat modes (offline / web / auto), document ingestion + retrieval, streaming tokens via SSE, source citations, evaluation hooks, and optional tracing.
 
 ---
 
