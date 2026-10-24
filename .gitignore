@@ -7,12 +7,15 @@ frontend/dist/
 *.py[cod]
 
 # IDE/editors
-.vscode/      # VS Code
-.idea/        # JetBrains (PyCharm, WebStorm)
+# VS Code
+.vscode/
+# JetBrains (PyCharm, WebStorm)
+.idea/
 
 # Local data & logs
 chroma_db/
 backend/chroma_db/
+backend/var/
 backend/uploads/
 backend/uploads_staged/
 backend/logs/
